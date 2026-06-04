@@ -1,0 +1,102 @@
+[
+  {
+    "id": "MKT-1000",
+    "instrument": "AAPL",
+    "asset_class": "Equity",
+    "currency": "USD",
+    "price": 4140.8,
+    "source": "Refinitiv",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1001",
+    "instrument": "MSFT",
+    "asset_class": "Equity",
+    "currency": "USD",
+    "price": 1107.35,
+    "source": "ICE",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1002",
+    "instrument": "NVDA",
+    "asset_class": "Equity",
+    "currency": "USD",
+    "price": 401.81,
+    "source": "Bloomberg",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1003",
+    "instrument": "US10Y",
+    "asset_class": "Fixed Income",
+    "currency": "USD",
+    "price": 3058.99,
+    "source": "ICE",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1004",
+    "instrument": "DE10Y",
+    "asset_class": "Fixed Income",
+    "currency": "EUR",
+    "price": 4073.18,
+    "source": "Bloomberg",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1005",
+    "instrument": "EURUSD",
+    "asset_class": "FX",
+    "currency": "USD",
+    "price": 4388.93,
+    "source": "Bloomberg",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1006",
+    "instrument": "USDJPY",
+    "asset_class": "FX",
+    "currency": "JPY",
+    "price": 313.99,
+    "source": "Bloomberg",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1007",
+    "instrument": "BRENT",
+    "asset_class": "Commodity",
+    "currency": "USD",
+    "price": 3508.57,
+    "source": "Refinitiv",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1008",
+    "instrument": "GOLD",
+    "asset_class": "Commodity",
+    "currency": "USD",
+    "price": 2062.21,
+    "source": "ICE",
+    "as_of": "2026-06-04",
+    "stale": false
+  },
+  {
+    "id": "MKT-1009",
+    "instrument": "SPX",
+    "asset_class": "Index",
+    "currency": "USD",
+    "price": 2796.55,
+    "source": "ICE",
+    "as_of": "2026-06-04",
+    "stale": false
+  }
+]

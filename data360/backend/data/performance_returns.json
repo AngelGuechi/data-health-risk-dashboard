@@ -1,0 +1,130 @@
+[
+  {
+    "portfolio": "Global Equity",
+    "period": "1D",
+    "return_pct": 3.35,
+    "benchmark_pct": 1.91,
+    "excess_pct": 1.44,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Global Equity",
+    "period": "MTD",
+    "return_pct": -0.23,
+    "benchmark_pct": 0.74,
+    "excess_pct": -0.97,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Global Equity",
+    "period": "QTD",
+    "return_pct": 2.14,
+    "benchmark_pct": 3.58,
+    "excess_pct": -1.44,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Global Equity",
+    "period": "YTD",
+    "return_pct": 0.92,
+    "benchmark_pct": -0.35,
+    "excess_pct": 1.27,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "period": "1D",
+    "return_pct": 4.27,
+    "benchmark_pct": 4.83,
+    "excess_pct": -0.56,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "period": "MTD",
+    "return_pct": -2.59,
+    "benchmark_pct": -3.46,
+    "excess_pct": 0.87,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "period": "QTD",
+    "return_pct": 5.51,
+    "benchmark_pct": 5.22,
+    "excess_pct": 0.29,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "period": "YTD",
+    "return_pct": -2.85,
+    "benchmark_pct": -3.03,
+    "excess_pct": 0.18,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "period": "1D",
+    "return_pct": -2.88,
+    "benchmark_pct": -3.01,
+    "excess_pct": 0.13,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "period": "MTD",
+    "return_pct": -1.67,
+    "benchmark_pct": -1.97,
+    "excess_pct": 0.3,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "period": "QTD",
+    "return_pct": 1.16,
+    "benchmark_pct": 0.69,
+    "excess_pct": 0.47,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "period": "YTD",
+    "return_pct": -2.37,
+    "benchmark_pct": -2.23,
+    "excess_pct": -0.14,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "period": "1D",
+    "return_pct": 5.08,
+    "benchmark_pct": 5.96,
+    "excess_pct": -0.88,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "period": "MTD",
+    "return_pct": 4.79,
+    "benchmark_pct": 5.09,
+    "excess_pct": -0.3,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "period": "QTD",
+    "return_pct": 2.94,
+    "benchmark_pct": 2.02,
+    "excess_pct": 0.92,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "period": "YTD",
+    "return_pct": 5.58,
+    "benchmark_pct": 4.93,
+    "excess_pct": 0.65,
+    "as_of": "2026-06-04"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "portfolio": "Global Equity",
+    "security": "NVDA",
+    "quantity": 53185,
+    "market_value": 51836991.54,
+    "weight_pct": 13.67,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Global Equity",
+    "security": "US10Y",
+    "quantity": 83639,
+    "market_value": 21185874.1,
+    "weight_pct": 20.24,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Global Equity",
+    "security": "BRENT",
+    "quantity": 30835,
+    "market_value": 49470061.97,
+    "weight_pct": 5.96,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Global Equity",
+    "security": "AAPL",
+    "quantity": 68485,
+    "market_value": 50828914.01,
+    "weight_pct": 14.46,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "security": "BRENT",
+    "quantity": 2100,
+    "market_value": 18900132.24,
+    "weight_pct": 8.93,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "security": "AAPL",
+    "quantity": 64722,
+    "market_value": 25510101.68,
+    "weight_pct": 14.57,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "security": "US10Y",
+    "quantity": 84259,
+    "market_value": 71892170.52,
+    "weight_pct": 3.83,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "US Core Bond",
+    "security": "MSFT",
+    "quantity": 67857,
+    "market_value": 31494098.67,
+    "weight_pct": 3.59,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "security": "MSFT",
+    "quantity": 75693,
+    "market_value": 2322163.28,
+    "weight_pct": 2.37,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "security": "GOLD",
+    "quantity": 26624,
+    "market_value": 6069299.4,
+    "weight_pct": 2.82,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "security": "NVDA",
+    "quantity": 31316,
+    "market_value": 72542800.8,
+    "weight_pct": 17.16,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Emerging Markets",
+    "security": "BRENT",
+    "quantity": 43784,
+    "market_value": 10971306.85,
+    "weight_pct": 3.64,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "security": "US10Y",
+    "quantity": 9165,
+    "market_value": 20754862.56,
+    "weight_pct": 2.84,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "security": "AAPL",
+    "quantity": 52594,
+    "market_value": 11070509.35,
+    "weight_pct": 5.45,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "security": "GOLD",
+    "quantity": 67769,
+    "market_value": 21960751.11,
+    "weight_pct": 10.0,
+    "as_of": "2026-06-04"
+  },
+  {
+    "portfolio": "Balanced Growth",
+    "security": "BRENT",
+    "quantity": 64182,
+    "market_value": 45676562.51,
+    "weight_pct": 18.38,
+    "as_of": "2026-06-04"
+  }
+]

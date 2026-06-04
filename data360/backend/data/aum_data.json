@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "Global Equity",
+    "aum_usd": 22137729002.05,
+    "prev_aum_usd": 22084575306.53,
+    "change_pct": 0.24,
+    "as_of": "2026-06-04"
+  },
+  {
+    "entity": "US Core Bond",
+    "aum_usd": 27487024279.08,
+    "prev_aum_usd": 27152092555.71,
+    "change_pct": 1.23,
+    "as_of": "2026-06-04"
+  },
+  {
+    "entity": "Emerging Markets",
+    "aum_usd": 14040053471.29,
+    "prev_aum_usd": 14020569875.48,
+    "change_pct": 0.14,
+    "as_of": "2026-06-04"
+  },
+  {
+    "entity": "Balanced Growth",
+    "aum_usd": 31077477126.8,
+    "prev_aum_usd": 30248689372.74,
+    "change_pct": 2.74,
+    "as_of": "2026-06-04"
+  },
+  {
+    "entity": "Firmwide",
+    "aum_usd": 13283287242.9,
+    "prev_aum_usd": 13460006332.06,
+    "change_pct": -1.31,
+    "as_of": "2026-06-04"
+  }
+]

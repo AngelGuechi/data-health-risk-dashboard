@@ -1,0 +1,142 @@
+[
+  {
+    "trade_id": "TRD-20250",
+    "security": "US10Y",
+    "side": "SELL",
+    "quantity": 2348,
+    "price": 897.13,
+    "status": "SETTLED",
+    "counterparty": "MS",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20251",
+    "security": "NVDA",
+    "side": "SELL",
+    "quantity": 1730,
+    "price": 321.7,
+    "status": "SETTLED",
+    "counterparty": "GS",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20252",
+    "security": "GOLD",
+    "side": "BUY",
+    "quantity": 3628,
+    "price": 402.98,
+    "status": "SETTLED",
+    "counterparty": "JPM",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20253",
+    "security": "BRENT",
+    "side": "BUY",
+    "quantity": 2890,
+    "price": 809.33,
+    "status": "SETTLED",
+    "counterparty": "JPM",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20254",
+    "security": "GOLD",
+    "side": "SELL",
+    "quantity": 980,
+    "price": 63.3,
+    "status": "PENDING",
+    "counterparty": "GS",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20255",
+    "security": "AAPL",
+    "side": "BUY",
+    "quantity": 3164,
+    "price": 104.19,
+    "status": "SETTLED",
+    "counterparty": "JPM",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20256",
+    "security": "AAPL",
+    "side": "SELL",
+    "quantity": 1513,
+    "price": 237.32,
+    "status": "SETTLED",
+    "counterparty": "BarCap",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20257",
+    "security": "AAPL",
+    "side": "SELL",
+    "quantity": 4941,
+    "price": 57.63,
+    "status": "PENDING",
+    "counterparty": "BarCap",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20258",
+    "security": "NVDA",
+    "side": "SELL",
+    "quantity": 2083,
+    "price": 677.49,
+    "status": "PENDING",
+    "counterparty": "GS",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20259",
+    "security": "MSFT",
+    "side": "BUY",
+    "quantity": 3521,
+    "price": 538.73,
+    "status": "SETTLED",
+    "counterparty": "GS",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20260",
+    "security": "BRENT",
+    "side": "SELL",
+    "quantity": 223,
+    "price": 528.91,
+    "status": "PENDING",
+    "counterparty": "GS",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20261",
+    "security": "MSFT",
+    "side": "SELL",
+    "quantity": 4210,
+    "price": 446.29,
+    "status": "PENDING",
+    "counterparty": "JPM",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20262",
+    "security": "NVDA",
+    "side": "BUY",
+    "quantity": 300,
+    "price": 324.15,
+    "status": "SETTLED",
+    "counterparty": "JPM",
+    "settlement_date": "2026-06-06"
+  },
+  {
+    "trade_id": "TRD-20263",
+    "security": "GOLD",
+    "side": "SELL",
+    "quantity": 4076,
+    "price": 760.45,
+    "status": "PENDING",
+    "counterparty": "MS",
+    "settlement_date": "2026-06-06"
+  }
+]

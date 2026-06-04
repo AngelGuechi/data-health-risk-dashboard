@@ -1,0 +1,88 @@
+[
+  {
+    "dataset": "data1",
+    "file": "upload_data1.json",
+    "asset": "Portfolio Holdings",
+    "domain": "Positions",
+    "analysis": {
+      "quality": 57,
+      "freshness": 70,
+      "availability": 97,
+      "reliability": 97,
+      "row_count": 39,
+      "columns": [
+        "allocation",
+        "alpha",
+        "as_of",
+        "asset_type",
+        "aum_usd",
+        "benchmark",
+        "beta",
+        "counterparty",
+        "currency",
+        "duration",
+        "exposure_usd",
+        "fund",
+        "fund_size",
+        "id",
+        "instrument",
+        "nav",
+        "portfolio",
+        "price",
+        "quantity",
+        "report_date",
+        "return_pct",
+        "security",
+        "settlement_date",
+        "shares",
+        "side",
+        "source",
+        "stale",
+        "status",
+        "trade_id",
+        "var_95",
+        "weight",
+        "yield_pct"
+      ],
+      "summary": "39 rows \u00b7 32 columns. Quality 57, Freshness 70, Availability 97, Reliability 97.",
+      "notes": [
+        "71% of cells are missing/empty.",
+        "Most recent record is 10 day(s) old.",
+        "1 duplicate identifier(s) found."
+      ]
+    },
+    "row_count": 39,
+    "uploaded_at": "2026-06-04T13:01:11",
+    "original_filename": "data1.json"
+  },
+  {
+    "dataset": "cg_data_1",
+    "file": "upload_cg_data_1.json",
+    "asset": "Market Data",
+    "domain": "Reference",
+    "analysis": {
+      "quality": 99,
+      "freshness": 76,
+      "availability": 100,
+      "reliability": 100,
+      "row_count": 40,
+      "columns": [
+        "as_of",
+        "asset_class",
+        "currency",
+        "id",
+        "instrument",
+        "price",
+        "source",
+        "stale"
+      ],
+      "summary": "40 rows \u00b7 8 columns. Quality 99, Freshness 76, Availability 100, Reliability 100.",
+      "notes": [
+        "Most recent record is 8 day(s) old."
+      ]
+    },
+    "row_count": 40,
+    "uploaded_at": "2026-06-04T13:08:56",
+    "original_filename": "cg-data-1.js"
+  }
+]
